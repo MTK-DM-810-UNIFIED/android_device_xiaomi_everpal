@@ -1,2 +1,8 @@
 # Device specific properties
 import /system/etc/props/${ro.boot.board_id}.prop
+
+#InfinityX
+ro.infinity.soc=Mediatek Dimensity 810
+ro.infinity.battery=5000 mAh
+ro.infinity.display=1080 x 2400, 90 Hz
+ro.infinity.camera=50MP + 8MP
